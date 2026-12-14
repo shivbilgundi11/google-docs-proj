@@ -1,3 +1,4 @@
+import { Button } from "@/components/ui/button";
 import { FileText } from "lucide-react";
 
 export default function Page() {
@@ -9,6 +10,8 @@ export default function Page() {
         <span className="text-blue-600">Google Docs</span>{" "}
         <span className="text-red-600">Clone</span>
       </h1>
+
+      <Button>Button</Button>
     </div>
   );
 }
