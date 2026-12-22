@@ -1,5 +1,5 @@
-import { Button } from "@/components/ui/button";
 import { FileText } from "lucide-react";
+import Link from "next/link";
 
 export default function Page() {
   return (
@@ -9,6 +9,14 @@ export default function Page() {
         <span className="text-blue-600">Google</span>
         <span className="text-red-500"> Docs</span>
       </h1>
+
+      <h4>
+        Please click{" "}
+        <Link href={"/documents/123"} className="text-blue-500 underline">
+          here
+        </Link>{" "}
+        on below link to go to doc. id 123
+      </h4>
     </div>
   );
 }
