@@ -161,11 +161,14 @@ body {
       > label {
         flex: 0 0 auto;
         margin-right: 0.5rem;
+        margin-top: 0.3em;
         user-select: none;
+        line-height: inherit;
       }
 
       > div {
         flex: 1 1 auto;
+        min-width: 0;
       }
     }
 
